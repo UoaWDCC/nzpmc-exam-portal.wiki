@@ -1,1 +1,1 @@
-This is a living wiki to track the progress of the project, outline the conventions used, and system architecture.
+This is a living wiki to track the progress of the project, outline the conventions used, and system architecture. We recommend the user to start at [[Getting Started]]
