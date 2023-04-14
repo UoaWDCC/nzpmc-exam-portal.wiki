@@ -6,8 +6,62 @@ Follow the `README.md` files in both directories. This relies on Firebase creden
 # Conventions
 Review the Coding [[Conventions]] as given in this wiki.
 
-# Ticket 000
-## Update documentation with name
+# Induction
+## Task 1: Perform authenticated query on backend
+- Navigate to the firebase project and add a user login under authentication. Copy your userId.
+- Execute `npm run login -- [userId]`. This should provide you with a authorization header.
+- Alternatively, set the `.env` variable `USER_ID` with your userId. Then, run `npm run login`. This removes the need to constantly fetch your user ID.
+- Run the server and navigate to `/graphql`.
+- Query the server by passing in the JWT in the Authorisation header.
+
+E.g.
+```
+query Query {
+  currentTime
+}
+```
+
+<img width="1088" alt="image" src="https://user-images.githubusercontent.com/60201391/231908321-ebc5f4e4-aa7c-482d-af7b-67160c3196b8.png">
+
+- You should get an admin role error when trying to run
+```
+query Query {
+  users {
+    users {
+      displayName
+    }
+  }
+}
+
+```
+
+<img width="1128" alt="image" src="https://user-images.githubusercontent.com/60201391/231909602-d7748a78-6f0f-41af-9ea1-352263163888.png">
+
+
+## Task 2: Perform authenticated query with admin claim on backend
+- Execute `npm run admin -- [userId]` or `npm run admin`. Make sure this is done after you log in.
+- You should now be able to perform the following query.
+- Note that `npm run user` can be used to remove admin privilleges.
+
+E.g.
+```
+query Query {
+  users {
+    users {
+      displayName
+    }
+  }
+}
+
+```
+
+<img width="1128" alt="image" src="https://user-images.githubusercontent.com/60201391/231906633-a402a32f-3ea5-4bda-9919-f0726f565642.png">
+
+## Task 3: Run frontend
+- Run the frontend and ensure you can navigate to the following site.
+<img width="1126" alt="image" src="https://user-images.githubusercontent.com/60201391/231909174-92645813-7f2c-487d-9691-03f368e6a7c5.png">
+
+## Task 4: Ticket 000 Update documentation with name
 - Create a new branch from `master` of the form `000_add-name-[name]`. E.g., `000_add-name-john-chen`.
 - Update your name on the outer `README.md` and commit this change using the prescribed conventions. E.g., `git add .`, `git commit -m 'doc: add name to readme'`. Then, push these changes with `git push -u origin 000_add-name-[name]`.
 - Raise a pull request when you're satisfied with your change. Fill in the template as appropriate. Add yourself as the assignee and add the Tech Lead as a reviewer. Add another member of the team as a reviewer (try to pick someone different to other PR's raised).
