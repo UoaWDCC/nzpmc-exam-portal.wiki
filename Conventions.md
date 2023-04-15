@@ -17,7 +17,7 @@
 - E.g. `feat: add login button to homepage`
 
 # Branches
-Branch name should be all lowercase and follow the format [ticket ID]_[ticket title] e.g. `014-user-login`. Ticket IDs are derived from the project board and should have 3 significant numbers (i.e. it would not be `1_do-something` but `001_do-something`).
+Branch name should be all lowercase and follow the format [ticket ID]_[ticket title] e.g. `014_user-login`. Ticket IDs are derived from the project board and should have 3 significant numbers (i.e. it would not be `1_do-something` but `001_do-something`).
 
 # Pull Requests
 PR title should be the same as the ticket title, with the ticket ID at the start. E.g., `014 User Login`.
