@@ -2,6 +2,7 @@ A series of small checks for those new to this repository.
 
 # Set Up
 Follow the `README.md` files in both directories. This relies on Firebase credentials are properly issued. Note that there may be a limit to the number of private keys that is able to be generated. Use a service such as https://privnote.com/ to create a self destructing note to pass a private key for use with other members.
+<kbd>ctrl</kbd> + <kbd>c</kbd> can be used to safely terminate processes.
 
 # Conventions
 Review the Coding [[Conventions]] as given in this wiki.
@@ -60,7 +61,9 @@ query Query {
 <img width="1128" alt="image" src="https://user-images.githubusercontent.com/60201391/231906633-a402a32f-3ea5-4bda-9919-f0726f565642.png">
 
 ## Task 3: Run frontend
-- Run the frontend and ensure you can navigate to the following site.
+- With the backend running, run the frontend (you will need to open a new terminal).
+- Log in with your university email, and create a log-in if needed. Your tech lead may have already created a log-in for you - in this case, click <kbd>FORGOT PASSWORD?</kbd> to set your password.
+- Ensure you can navigate to the following site, and that the info box is blue not red. A red box most likely means the backend is not running properly on your device.
 <img width="1126" alt="image" src="https://user-images.githubusercontent.com/60201391/231909174-92645813-7f2c-487d-9691-03f368e6a7c5.png">
 
 ## Task 4: Ticket 000 Update documentation with name
