@@ -9,10 +9,11 @@ Review the Coding [[Conventions]] as given in this wiki.
 # Induction
 ## Task 1: Perform authenticated query on backend
 - Navigate to the firebase project and add a user login under authentication. Copy your userId.
-- Execute `npm run login -- [userId]`. This should provide you with a authorization header.
+- Execute `npm run login -- [userId]`. This should provide you with a JWT (JSON Web Token) authorization header.
 - Alternatively, set the `.env` variable `USER_ID` with your userId. Then, run `npm run login`. This removes the need to constantly fetch your user ID.
 - Run the server and navigate to `/graphql`.
-- Query the server by passing in the JWT in the Authorisation header.
+- Add the JWT as a new Authorization header in the headers tab.
+- Attempt to query the server (see below).
 
 E.g.
 ```
@@ -40,8 +41,9 @@ query Query {
 
 ## Task 2: Perform authenticated query with admin claim on backend
 - Execute `npm run admin -- [userId]` or `npm run admin`. Make sure this is done after you log in.
+- Run `npm run login` again to generate a new (admin) JWT and add as header. Ensure the new header is ticked.
 - You should now be able to perform the following query.
-- Note that `npm run user` can be used to remove admin privilleges.
+- Note that `npm run user` can be used to remove admin privileges.
 
 E.g.
 ```
