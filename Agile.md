@@ -11,26 +11,34 @@ Sprint team size: 2
 
 ### First Week
 - `Mon`: Backlog Refinement (leads)
-- `Tue`: Sprint Retro & Planning Meeting (2-4 pm ROOM-TBD)
+- `Tue`: Planning Meeting (2-4 pm ROOM-TBD)
 - `Fri`: Discord Standup
 
 ### Second Week
-- `Tue`: Mid-Sprint Check-In (2-4 pm ROOM-TBD)
+- `Tue`: Mid-Sprint Meeting (2-4 pm ROOM-TBD)
 - `Fri`: Discord Standup
 
-Development times are be flexible and managed within each sprint team.
+Development sessions are flexible and managed by each sprint team.
 
 # Backlog Refinement
 TBD
 
-# Sprint Retrospective
-TBD
-
 # Planning Meeting
+
+## Sprint Review
 TBD
 
-# Mid-Sprint Check-In
+## Sprint Retrospective
+TBD
+
+## Sprint Planning
+TBD
+
+# Mid-Sprint Meeting
 TBD
 
 # Discord Standups
+TBD
+
+# Dev Sessions
 TBD
