@@ -16,6 +16,7 @@
 - Google Drive: https://drive.google.com/drive/folders/1iusyq6nIObCnpuyor7Bv7Gk5q-aWUvul
 
 # Learning
+- Git collaboration: https://www.atlassian.com/git/tutorials/syncing
 - GraphQL + Express + Node: https://www.youtube.com/watch?v=ZQL7tL2S0oQ
 - VueJS: https://www.youtube.com/watch?v=qZXt1Aom3Cs
 - The answers to all coding questions xd: https://stackoverflow.com/
