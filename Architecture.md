@@ -30,6 +30,9 @@ On loading of **/**, there is a redirect to **/app**, which then either:
 - Redirects to **/auth** if the current user is not authenticated or does not exist
 - Redirects to **/app/exams** if the current user is authenticated and exists
 
+## Authentication
+The **/auth** route has allows the user to sign in or sign up, and redirects back to **/app** on successful completion. This authentication is handled by firebase.
+
 <h2 id="exam-pages"> Exam pages </h2>
 
 ![image](https://user-images.githubusercontent.com/100653148/232413925-9c540d5a-a9da-416b-a418-d8a6f55a947d.png)
