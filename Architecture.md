@@ -25,6 +25,11 @@ The frontend is built with Vue and has the following structure.
 
 *Please see ["Exam pages"](#exam-pages) section for details about the **/app/exam/:quizID** route*
 
+## Entry Point
+On loading of **/**, there is a redirect to **/app**, which then either:
+- Redirects to **/auth** if the current user is not authenticated or does not exist
+- Redirects to **/app/exams** if the current user is authenticated and exists
+
 <h2 id="exam-pages"> Exam pages </h2>
 
 ![image](https://user-images.githubusercontent.com/100653148/232413925-9c540d5a-a9da-416b-a418-d8a6f55a947d.png)
@@ -39,9 +44,6 @@ The frontend is built with Vue and has the following structure.
 ![image](https://user-images.githubusercontent.com/100653148/232413116-1ef3cbba-59ac-46c4-84f8-ae9c4c328740.png)
 
 ![image](https://user-images.githubusercontent.com/100653148/232413035-85fd922a-96f1-4903-a54f-e489c266706a.png)
-
-
-
 
 # Backend
 The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
