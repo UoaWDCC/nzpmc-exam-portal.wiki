@@ -15,11 +15,30 @@ The frontend is built with Vue and has the following structure.
 <pre>
 <b>/</b> <- Redirects to /app
 <b>/app</b> (src/components/App/index.vue) <- Entry Point
-<b>/app/exams</b> (src/components/App/Exam/index.vue)
+<b>/app/exams</b> (src/components/App/Exam<b>s</b>/index.vue)
+<b>/app/exam/:quizID</b> (src/components/App/Exam/index.vue) <- Please see "Exam pages" section for important details
 <b>/app/admin</b> (src/components/App/Admin/index.vue)
 <b>/auth</b> (src/components/Auth/index.vue)
 <b>/site</b> (src/components/Site/index.vue)
 </pre>
+Components for each page are contained in the same folder as their *index.vue*
+
+## Exam pages
+![image](https://user-images.githubusercontent.com/100653148/232413925-9c540d5a-a9da-416b-a418-d8a6f55a947d.png)
+
+*Sample document from collection *UserQuizs**
+> **Green** is the id passed as the parameter to **/app/exam/:quizID** and note that the **red** userID **MUST** be the currently logged in user for the exam to appear, otherwise you will get the following:
+
+![image](https://user-images.githubusercontent.com/100653148/232415083-7bef34ba-d438-4512-8b8f-217b2f07f303.png)
+
+>Example
+
+![image](https://user-images.githubusercontent.com/100653148/232413116-1ef3cbba-59ac-46c4-84f8-ae9c4c328740.png)
+
+![image](https://user-images.githubusercontent.com/100653148/232413035-85fd922a-96f1-4903-a54f-e489c266706a.png)
+
+
+
 
 # Backend
 The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
