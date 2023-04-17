@@ -16,14 +16,17 @@ The frontend is built with Vue and has the following structure.
 <b>/</b> <- Redirects to /app
 <b>/app</b> (src/components/App/index.vue) <- Entry Point
 <b>/app/exams</b> (src/components/App/Exam<b>s</b>/index.vue)
-<b>/app/exam/:quizID</b> (src/components/App/Exam/index.vue) <- Please see "Exam pages" section for important details
+<b>/app/exam/:quizID</b> (src/components/App/Exam/index.vue) <- 
 <b>/app/admin</b> (src/components/App/Admin/index.vue)
 <b>/auth</b> (src/components/Auth/index.vue)
 <b>/site</b> (src/components/Site/index.vue)
 </pre>
-Components for each page are contained in the same folder as their *index.vue*
+*Components for each page are contained in the same folder as their *index.vue**
 
-## Exam pages
+*Please see ["Exam pages"](#exam-pages) section for details about the **/app/exam/:quizID** route*
+
+<h2 id="exam-pages"> Exam pages </h2>
+
 ![image](https://user-images.githubusercontent.com/100653148/232413925-9c540d5a-a9da-416b-a418-d8a6f55a947d.png)
 
 *Sample document from collection *UserQuizs**
