@@ -7,16 +7,14 @@ There is an in-depth article on Agile in [[Resources]] if you want to learn more
 Sprint cycle length: 2 weeks  
 Sprint team size: 2
 
-<<< Preliminary - will be changed >>>
-
 ### First Week
-- `Mon`: Backlog Refinement (leads)
-- `Tue`: Planning Meeting (2-4 pm ROOM-TBD)
+- `Mon`: Planning Meeting (10am - 12pm, 260-205)
 - `Fri`: Discord Standup
 
 ### Second Week
-- `Tue`: Mid-Sprint Meeting (2-4 pm ROOM-TBD)
+- `Mon`: Mid-Sprint Meeting (10am - 12pm, 260-205)
 - `Fri`: Discord Standup
+- `Sun`: Backlog Refinement (leads)
 
 Development sessions are flexible and managed by each sprint team.
 
