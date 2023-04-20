@@ -1,7 +1,9 @@
 A series of small checks for those new to this repository.
 
 # Set Up
-Follow the `README.md` files in both directories. This relies on Firebase credentials are properly issued. Note that there may be a limit to the number of private keys that is able to be generated. Use a service such as https://privnote.com/ to create a self destructing note to pass a private key for use with other members.
+Follow the `README.md` files in both directories. This relies on Firebase credentials being properly issued. Note that there may be a limit to the number of private keys that is able to be generated. Use a service such as https://privnote.com/ to create a self-destructing note to pass a private key for use with other members.
+
+Note that the file src/resolvers/resolvers-types.ts will be automatically regenerated upon running the backend. You can safely discard these changes in git.  
 <kbd>ctrl</kbd> + <kbd>c</kbd> can be used to safely terminate processes.
 
 # Conventions
