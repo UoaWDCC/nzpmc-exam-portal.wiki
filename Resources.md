@@ -11,6 +11,7 @@
 - [Google Drive](https://drive.google.com/drive/folders/1iusyq6nIObCnpuyor7Bv7Gk5q-aWUvul)
 - [AgilePoker](https://agilepoker.app/)
 - [EasyRetro](https://easyretro.io/)
+- [Kanban](https://github.com/orgs/UoaWDCC/projects/23)
 
 # Software
 - [Visual Studio Code](https://code.visualstudio.com/download)
