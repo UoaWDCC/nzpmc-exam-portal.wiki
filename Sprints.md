@@ -2,6 +2,7 @@ WDCC follows Scrum methodology (part of Agile). This just means we break down de
 
 There is an in-depth article on Agile in [[Resources]] if you want to learn more.
 
+
 # Overview
 
 Sprint cycle length: 2 weeks  
@@ -18,30 +19,69 @@ Sprint team size: 2
 
 Development sessions are flexible and managed by each sprint team.
 
+
 # Planning Meeting
 
-Time: Mondays, 10am - 12pm  
+Time: Mondays, 10:05 am - 11:55 am  
 Location: 260-205
 
-TBD
+We'll meet on the first Monday of each sprint to review the previous sprint and plan for the next one. This'll help us maintain a clear sense of direction while having the flexibility to incorporate feedback!
+
+Consists of a sprint review and sprint planning.
 
 ## Sprint Review
-TBD
 
-## Sprint Retrospective
-TBD
+~ 30 min
+
+### Debrief
+
+The first task of any sprint is to review what work was completed last sprint cycle, and what work still needs to be done.
+
+Don't worry if you haven't completed everything you were allocated last cycle! We expect you to give tasks your best shot, but if you come up against technical issues or you're suddenly swamped with work, that's okay. We'll review what still needs to be done and insert it into the upcoming sprint.
+
+### Retrospective
+
+A sprint retro is about getting feedback. We'll use EasyRetro Boards to do this efficiently!
+
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/121474948/233351691-f5125342-d330-4556-84b1-28d962ca4e45.png">
+
+I encourage you to keep these four categories in the back of your mind as you go about your tasks in each sprint. During the meeting, we'll contribute to the board and discuss the points as they come up, and just before moving on, we'll collate everything into a few action points.
 
 ## Sprint Planning
-TBD
+
+~ 45 min
+
+### Sprint Goal
+
+We'll kick off planning by quickly reviewing the project backlog. Then we'll decide on a sprint goal and select relevant tickets to bring into the sprint.
+
+If you're unfamiliar with the WDCC ticket structure, see [[Tickets]].
+
+### Storypointing
+
+Storypointing refers to assigning tickets a 'storypoint' score based on the complexity of the user story.
+- More complicated --> higher storypoint
+- More work --> higher storypoint
+- More uncertainty in time to complete --> higher storypoint
+
+For each ticket, we'll first reread the user story and DoD in more detail and define any points of unclarity as a team. We'll then play a round of AgilePoker to generate an average storypoint for the ticket, and follow up on any outlying storypoints.
+
+### Ticket Assignment
+
+The final part of a planning meeting will involve creating teams of 2 - 3 and assigning tickets to each team based on preference and storypoint. We'll aim to pair more experienced and less experienced members together and shuffle these teams frequently so everyone gets a chance to learn and contribute in a range of supportive environments.
+
 
 # Mid-Sprint Meeting
 TBD
 
+
 # Backlog Refinement
 TBD
 
+
 # Discord Standups
 TBD
+
 
 # Dev Sessions
 TBD
