@@ -7,11 +7,11 @@
 - [Google API](https://console.cloud.google.com/apis/credentials?project=nzpmc-backend)
 
 # Agile
-- [Discord](https://discord.com/channels/1085807272694919189/1086419007881621504)
-- [Google Drive](https://drive.google.com/drive/folders/1iusyq6nIObCnpuyor7Bv7Gk5q-aWUvul)
-- [AgilePoker](https://agilepoker.app/)
-- [EasyRetro](https://easyretro.io/)
 - [Kanban](https://github.com/orgs/UoaWDCC/projects/23)
+- [Google Drive](https://drive.google.com/drive/folders/1iusyq6nIObCnpuyor7Bv7Gk5q-aWUvul)
+- [Discord](https://discord.com/channels/1085807272694919189/1086419007881621504)
+- [EasyRetro](https://easyretro.io/)
+- [AgilePoker](https://agilepoker.app/)
 
 # Software
 - [Visual Studio Code](https://code.visualstudio.com/download)
