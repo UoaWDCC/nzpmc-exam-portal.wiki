@@ -62,7 +62,8 @@ query Query {
 
 ## Task 3: Run frontend
 - With the backend running, run the frontend (you will need to open a new terminal).
-- Log in with your university email, and create a log-in if needed. Your tech lead may have already created a log-in for you - in this case, click <kbd>FORGOT PASSWORD?</kbd> to set your password.
+- If you have not yet created an account, you will need to do so in Firebase. In Firebase, navigate to <kbd>Authentication</kbd> > <kbd>Users</kbd> and click <kbd>Add user</kbd>. Enter your email and a password in the pop-up that follows. If your email is already in the database, you may need to first delete the existing account (via <kbd>...</kbd> dropdown) before creating a new one.
+- Return to the frontend and log in with the email and password you used to create the account.
 - Ensure you can navigate to the following site, and that the info box is blue not red. A red box most likely means the backend is not running properly on your device.
 <img width="1126" alt="image" src="https://user-images.githubusercontent.com/60201391/231909174-92645813-7f2c-487d-9691-03f368e6a7c5.png">
 
