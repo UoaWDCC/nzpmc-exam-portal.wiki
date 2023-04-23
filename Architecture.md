@@ -52,6 +52,11 @@ The **/auth** route has allows the user to sign in or sign up, and redirects bac
 
 ![image](https://user-images.githubusercontent.com/100653148/232413035-85fd922a-96f1-4903-a54f-e489c266706a.png)
 
+## UI Library
+The NZPMC frontend uses [Vuetify](https://vuetifyjs.com/en/), a material UI component library
+
+Click [this link](https://vuetifyjs.com/en/components/all/) for styling/premade component options
+
 # Backend
 The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
 <img width="1118" alt="image" src="https://user-images.githubusercontent.com/60201391/232362719-bed4ff40-f3e9-4382-abc1-adb7e89fa4c0.png">
