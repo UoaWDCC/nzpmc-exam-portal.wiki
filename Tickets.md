@@ -1,22 +1,69 @@
-# Lifecycle
-- **Backlog:** Ticket has not been started yet and is unassigned
-- **To Do:** Ticket has not been started yet and is assigned to both an individual and to be worked on this sprint
+# Lifecycle (Status)
+- **Backlog:** Ticket is unassigned and in backlog
+- **To Do:** Ticket is assigned to a sprint team but has not been started yet
 - **In Progress:** Ticket is being worked on
-- **To Review:** Ticket is completed by assignee and PR is raised.
+- **To Review:** Ticket is completed by assignee and PR is raised
 - **Completed:** Ticket is marked as done (PR merged to master after approvals to PR procured)
+
 
 # Structure
 
-Each ticket has four parts.
+Each ticket has five parts:
+
+1. User story
+1. Acceptance Criteria
+1. Tests
+1. Definition of done
+1. Notes
+
+Additionally, each ticket has a name and up to ten labels.
 
 ## User Story
-TBD
+
+As a **[user description]**,  
+I want to be able to **[do specific actions]**,  
+So that **[something useful happens]**.
+
+E.g.  
+As an **administrator with access to manage users**,  
+I want to be able to **change a user's access level to read or write for articles**,  
+So that **only people with write permissions are able to post new articles**.
+
+We use this user-centric format to concisely and accurately convey what is required.
 
 ## Acceptance Criteria
-TBD
+
+This is a checkbox of sub-tasks to provide more detail/guidance if a ticket is particularly long or complicated.
+
+Scope restricted to development only.  
+Specific - unique to each ticket.
+
+E.g.
+- Admins can change a user's access level to read or write (not both).
+- Read-level users can view all articles on the dashboard.
+- Write-level users have the same read access as read-level users.
+- Only write-level users can create or edit articles.
+
+## Tests & Documentation
+
+This will be a list of tests that must be written & passed and documentation that must be added to the GitHub wiki in order for the ticket to be marked as complete.
+
+You may write more if you feel it would help!
+
+TODO: test examples.
 
 ## The Definition of Done
-TBD
+
+This is a checkbox of sub-tasks that must be done for each ticket for it to be marked as complete.
+
+Scope includes all high-level dev/non-dev tasks.  
+General - duplicated across all tickets.
+
+- Acceptance criteria met.
+- Required tests written.
+- Required documentation added to GitHub wiki.
+- PR raised and reviewed by 2 team members.
+- PR merged into master/feature branch.
 
 ## Notes
 
@@ -26,3 +73,18 @@ Includes:
 - Screenshots
 - Notes
 - Etc
+
+## Labels
+
+1. `Assignees`
+1. `Labels` (unused)
+1. `Milestone`
+1. `Status`
+1. `Linked pull requests`
+1. `Repository` (nzpmc-exam-portal)
+1. `End` (frontend/backend)
+1. `Type` (follows [commit conventions](https://github.com/UoaWDCC/nzpmc-exam-portal/wiki/Conventions#commits))
+1. `Story points`
+1. `Sprint`
+
+You can find examples on our [Project Board](https://github.com/orgs/UoaWDCC/projects/23/views/1).
