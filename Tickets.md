@@ -8,14 +8,17 @@
 
 # Structure
 
-Each ticket has five parts:
+There are dev (frontend/backend), admin, and design tickets.
+
+Each ticket has up to five parts:
 
 1. User story
 1. Acceptance Criteria
-1. Tests
+1. Tests & Documentation
 1. Definition of done
 1. Notes
 
+Not all tickets will require all five parts, especially admin and design tickets.  
 Additionally, each ticket has a name and up to ten labels.
 
 ## User Story
@@ -29,13 +32,11 @@ As an **administrator with access to manage users**,
 I want to be able to **change a user's access level to read or write for articles**,  
 So that **only people with write permissions are able to post new articles**.
 
-We use this user-centric format to concisely and accurately convey what is required.
+Where required, we will use this user-centric format to concisely and accurately convey what is required.
 
 ## Acceptance Criteria
 
-This is a checkbox of sub-tasks to provide more detail/guidance if a ticket is particularly long or complicated.
-
-Scope restricted to development only.  
+This is a checkbox of sub-tasks to provide more detail/guidance if a ticket is particularly long or complicated.  
 Specific - unique to each ticket.
 
 E.g.
@@ -46,31 +47,34 @@ E.g.
 
 ## Tests & Documentation
 
-This will be a list of tests that must be written & passed and documentation that must be added to the GitHub wiki in order for the ticket to be marked as complete.
+This is a list of the tests that must be written & passed and documentation that must be added to the GitHub wiki in order for the ticket to be marked as complete.
 
 You may write more if you feel it would help!
 
-TODO: test examples.
-
 ## The Definition of Done
 
-This is a checkbox of sub-tasks that must be done for each ticket for it to be marked as complete.
+This is a checkbox of sub-tasks that must be done for each ticket for it to be marked as complete.  
+General - duplicated across all tickets of a particular category.
 
-Scope includes all high-level dev/non-dev tasks.  
-General - duplicated across all tickets.
-
+### Dev
 - Acceptance criteria met.
 - Required tests written.
 - Required documentation added to GitHub wiki.
 - PR raised and reviewed by 2 team members.
 - PR merged into master/feature branch.
 
+### Admin
+- TODO
+
+### Design
+- TODO
+
 ## Notes
 
 Includes:
 - Context
 - Links
-- Screenshots
+- Screenshots/gifs
 - Notes
 - Etc
 
@@ -82,8 +86,8 @@ Includes:
 1. `Status`
 1. `Linked pull requests`
 1. `Repository` (nzpmc-exam-portal)
-1. `End` (frontend/backend)
-1. `Type` (follows [commit conventions](https://github.com/UoaWDCC/nzpmc-exam-portal/wiki/Conventions#commits))
+1. `Category` (frontend/backend/admin/design)
+1. `Type` (dev tickets only - follows [commit conventions](https://github.com/UoaWDCC/nzpmc-exam-portal/wiki/Conventions#commits))
 1. `Story points`
 1. `Sprint`
 
