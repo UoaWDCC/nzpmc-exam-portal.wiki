@@ -95,11 +95,11 @@ May consist of an organised teaching session, group development session, or just
 
 # Backlog Refinement
 
-~ 30 min
+~ 30 min (leads)
 
 There is a [ticket-requests](https://discord.com/channels/1085807272694919189/1096034983526813767) channel on the Discord where you can submit ticket ideas/bugs to be considered in the next sprint.
 
-The PM and TL will constantly update the Project Board backlog based on these, and will prepare a list of proposed tickets before each sprint planning meeting to streamline the planning process.
+The PM and TL will constantly update the Project Board backlog based on these, and will prepare a list of proposed tickets before each sprint planning meeting to streamline the planning process. Only leads are obligated to do backlog refinement, but anyone is welcome to help if they're keen!
 
 
 # Discord Standups
