@@ -1,0 +1,30 @@
+For external learning resources, see [[Resources]].
+
+# Git
+
+How do I create, edit, and merge a development branch?
+
+Create new local branch.  
+`git branch 000_test-branch`
+
+View local branches.  
+`git branch`
+
+Switch HEAD to branch.  
+`git checkout 000_test-branch`
+
+Create remote version of branch.  
+`git push -u origin 000_test-branch`
+
+Now you can commit and push to the new branch as usual.  
+`git add`  
+`git commit`  
+`git push`
+
+If you need to collaborate on a branch, push your version of the branch as normal, and request they fetch it.  
+`git push`  
+`git fetch`  
+`git checkout 000_test-branch`
+
+When ready to merge, raise a PR on [GitHub](https://github.com/UoaWDCC/nzpmc-exam-portal/branches) and merge to master.  
+Do your best to avoid merge conflicts, but if they do arise, message [stuck](https://discord.com/channels/1085807272694919189/1096032910861140028) on Discord for help.
