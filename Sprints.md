@@ -107,13 +107,13 @@ The PM and TL will constantly update the Project Board backlog based on these, a
 ~ 10 min
 
 Every Thursday, we'll each post a Discord status message in the [standups](https://discord.com/channels/1085807272694919189/1092009126441275392) channel to help get everyone up to speed on how everyone else is going.
-You can post at any time on Thursday, and the message you post will be heavily templated to save you (and others reading) time.
+You can post at any time on Thursday, and the message you post will be heavily templated to save you (and others reading) time. Each of these can be a single line response :)
 
-- List teammates (including yourself)
-- What you're currently working on
-- Any blockers?
-- Status (on track?)
-- Small announcements or anything else you think would be useful for others to see
+1. Updates since last meeting/standup
+1. What you're currently working on
+1. Any blockers?
+1. Status (on track?)
+1. Optional: small announcements or anything else you think would be useful for others to see
 
 If needed, we can adjust sprint goals/ticket details based on what's brought up in these standups.
 
