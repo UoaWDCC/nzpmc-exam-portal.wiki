@@ -8,6 +8,8 @@ The best command:
 `git reset --hard origin/master`
 
 # Frontend
+[WDCC NZMPC Frontend Deep Dive 24/04/23 (YouTube)](https://youtu.be/dyTYhIWo5CQ?t=64)
+
 The frontend is built with Vue and has the following structure.
 
 ## Sitemap
@@ -58,10 +60,11 @@ The NZPMC frontend uses [Vuetify](https://vuetifyjs.com/en/), a material UI comp
 Click [this link](https://vuetifyjs.com/en/components/all/) for styling/premade component options
 
 # Backend
-The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
-<img width="1118" alt="image" src="https://user-images.githubusercontent.com/60201391/232362719-bed4ff40-f3e9-4382-abc1-adb7e89fa4c0.png">
+[WDCC NZPMC Backend Deep Dive 17/04/23 (YouTube)](https://youtu.be/73f8l6a5BBk?t=1746)
 
-[NZPMC Backend Deep Dive (YouTube - starts at explanation of codebase)](https://youtu.be/73f8l6a5BBk?t=1746)
+The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
+
+<img width="1118" alt="image" src="https://user-images.githubusercontent.com/60201391/232362719-bed4ff40-f3e9-4382-abc1-adb7e89fa4c0.png">
 
 # Deployment
 TBD
