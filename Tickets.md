@@ -1,3 +1,5 @@
+A template can be found in the `.github` folder in the repo.
+
 # Lifecycle (Status)
 - **Backlog:** Ticket is unassigned and in backlog
 - **To Do:** Ticket is assigned to a sprint team but has not been started yet
