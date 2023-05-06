@@ -15,5 +15,7 @@ Branch name should be all lowercase and follow the format [ticket ID]_[ticket ti
 # Pull Requests
 PR title should be the same as the ticket title, with the ticket ID at the start. E.g., `014 User Login`.
 
+A template can be found in the `.github` folder in the repo.
+
 # Tickets
 Ticket conventions can be found on the dedicated [[Tickets]] page.
