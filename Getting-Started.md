@@ -6,14 +6,10 @@ Follow the `README.md` files in both directories. This relies on Firebase creden
 Note that the file `resolvers-types.ts` will be automatically regenerated upon running the backend. You can safely discard these changes in git.  
 <kbd>ctrl</kbd> + <kbd>c</kbd> can be used to safely terminate processes.
 
-### Yarn vue3_migration changes (created 04/05/23)
-Note that once migration to Vue 3 has been completed and vue3_migration has been merged into master, as part of the accompanying changes, npm will be replaced with Yarn for development. As part of setup, `yarn install` will only have to be run in the root directory, rather than in both the `server` and `client` directories. Then, `yarn run dev` should be run in each directory to start up the backend and frontend for development.
-
-As part of this change, Yarn workspaces has also been set up with three workspaces: `@nzpmc-exam-portal/server`, `@nzpmc-exam-portal/client`, and `@nzpmc-exam-portal/common` in each corresponding directory (i.e., the `server`, `client`, and `common` directories).
+### Yarn workspaces
+Yarn workspaces has also been set up with three workspaces: `@nzpmc-exam-portal/service`, `@nzpmc-exam-portal/client`, and `@nzpmc-exam-portal/common` in each corresponding directory (i.e., the `server`, `client`, and `common` directories).
 
 The `@nzpmc-exam-portal/common` workspace has been set up to contain modules/files that may be used in both the `server` and `client` (by including the workspace as a dependency in the `package.json` files in both the `server` and `client`). To use modules/files from the workspace, it can be imported with the reference: `@nzpmc-exam-portal/common/<path to file>`.
-
-TODO: update READMEs with this information once vue3_migration has been merged into master
 
 # Conventions
 Review the Coding [[Conventions]] as given in this wiki.
