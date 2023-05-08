@@ -6,13 +6,8 @@ Follow the `README.md` files in both directories. This relies on Firebase creden
 Note that the file `resolvers-types.ts` will be automatically regenerated upon running the backend. You can safely discard these changes in git.  
 <kbd>ctrl</kbd> + <kbd>c</kbd> can be used to safely terminate processes.
 
-### Yarn workspaces
-Yarn workspaces has also been set up with three workspaces: `@nzpmc-exam-portal/service`, `@nzpmc-exam-portal/client`, and `@nzpmc-exam-portal/common` in each corresponding directory (i.e., the `server`, `client`, and `common` directories).
-
-The `@nzpmc-exam-portal/common` workspace has been set up to contain modules/files that may be used in both the `server` and `client` (by including the workspace as a dependency in the `package.json` files in both the `server` and `client`). To use modules/files from the workspace, it can be imported with the reference: `@nzpmc-exam-portal/common/<path to file>`.
-
-# Conventions
-Review the Coding [[Conventions]] as given in this wiki.
+# Conventions and Learning
+Review the Coding [[Conventions]] as given in this wiki. Additionally, ensure you're comfortable with the content provided on the [[Learning]] page.
 
 # Induction
 ## Task 1: Perform authenticated query on backend
