@@ -7,7 +7,9 @@
 The best command:
 `git reset --hard origin/master`
 
-# Yarn workspaces
+# Yarn
+The Yarn version for this project has been set to `1.22.19`. 
+
 Yarn workspaces has also been set up with three workspaces: `@nzpmc-exam-portal/service`, `@nzpmc-exam-portal/client`, and `@nzpmc-exam-portal/common` in each corresponding directory (i.e., the `service`, `client`, and `common` directories).
 
 The `@nzpmc-exam-portal/common` workspace has been set up to contain modules/files that may be used in both the `service` and `client` (by including the workspace as a dependency in the `package.json` files in both the `service` and `client`). To use modules/files from the workspace, it can be imported with the reference: `@nzpmc-exam-portal/common/<path to file>`.
