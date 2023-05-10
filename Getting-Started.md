@@ -1,7 +1,7 @@
 A series of small checks for those new to this repository.
 
 # Set Up
-Follow the `README.md` files in both directories. This relies on Firebase credentials being properly issued. Note that there may be a limit to the number of private keys that is able to be generated. Use a service such as https://privnote.com/ to create a self-destructing note to pass a private key for use with other members.
+Follow the `README.md` file instructions in both the `server` and `client` directories. This relies on Firebase credentials being properly issued. Note that there may be a limit to the number of private keys that can be generated. Use a service such as https://privnote.com/ to create a self-destructing note to pass a private key for use with other members.
 
 Note that the file `resolvers-types.ts` will be automatically regenerated upon running the backend. You can safely discard these changes in git.  
 <kbd>ctrl</kbd> + <kbd>c</kbd> can be used to safely terminate processes.
@@ -11,7 +11,7 @@ Review the Coding [[Conventions]] as given in this wiki. Additionally, ensure yo
 
 # Induction
 ## Task 1: Perform authenticated query on backend
-- Navigate to the firebase project and add a user login under authentication. Copy your userId.
+- Navigate to the Firebase project and add a user login under authentication. Copy your userId.
 - Execute `npm run login -- [userId]`. This should provide you with a JWT (JSON Web Token) authorization header.
 - Alternatively, set the `.env` variable `USER_ID` with your userId. Then, run `npm run login`. This removes the need to constantly fetch your user ID.
 - Run the server and navigate to `/graphql`.
