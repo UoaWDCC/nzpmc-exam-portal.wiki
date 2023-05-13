@@ -1,12 +1,3 @@
-# Dev Fundamentals
-- [ ] package.json
-- [ ] .env files
-- [ ] codegen
-- [ ] ts vs js
-
-The best command:
-`git reset --hard origin/master`
-
 # Yarn
 The Yarn version for this project has been set to `1.22.19`. 
 
