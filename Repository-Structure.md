@@ -3,9 +3,11 @@ The Yarn version for this project has been set to `1.22.19`.
 
 Yarn workspaces has also been set up with three workspaces: `@nzpmc-exam-portal/service`, `@nzpmc-exam-portal/client`, and `@nzpmc-exam-portal/common` in each corresponding directory (i.e., the `service`, `client`, and `common` directories).
 
-The `@nzpmc-exam-portal/common` workspace has been set up to contain modules/files that may be used in both the `service` and `client` (by including the workspace as a dependency in the `package.json` files in both the `service` and `client`). To use modules/files from the workspace, it can be imported with the reference: `@nzpmc-exam-portal/common/<path to file>`.
+The `@nzpmc-exam-portal/common` workspace has been set up to contain modules/files that may be used in both the `service` and `client` (by including the workspace as a dependency in the `package.json` files in both the `service` and `client`). To use modules/files from the workspace, it can be imported by pointing to `@nzpmc-exam-portal/common` as with a regular node modules package. Types and common utility classes ought to be exposed in the `index.ts` file within common `src`.
 
-# Frontend (client)
+# Miscellaneous
+
+# Client
 [WDCC NZMPC Frontend Deep Dive 24/04/23 (YouTube)](https://youtu.be/dyTYhIWo5CQ?t=64)
 
 The frontend is built with Vue and has the following structure.
@@ -57,7 +59,7 @@ The NZPMC frontend uses [Vuetify](https://vuetifyjs.com/en/), a material UI comp
 
 Click [this link](https://vuetifyjs.com/en/components/all/) for styling/premade component options
 
-# Backend (service)
+# Service
 [WDCC NZPMC Backend Deep Dive 17/04/23 (YouTube)](https://youtu.be/73f8l6a5BBk?t=1746)
 
 The backend is built with Express.js and Node, exposes a GraphQL API, is hooked up to Firebase as a database, and has the following structure.
