@@ -10,7 +10,7 @@ Contact: projects@wdcc.co.nz
 ### [[Getting Started]]
 * Introduces new developers to the codebase. This should be read immediately after following the `README.md` instructions in both the `service` and `client` directories. 
 
-### [[Architecture]]
+### [[Repository Structure]]
 * Lays out the repository structure and runs through interaction between the different workspaces and files, explaining some important things to know before contributing to development.
 
 ### [[Conventions]]
