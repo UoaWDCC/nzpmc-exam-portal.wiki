@@ -1,5 +1,5 @@
 # Client
-- [NZPMC official websi](https://www.nzpmc.com/)
+- [NZPMC official website](https://www.nzpmc.com/)
 
 # Development
 - [GitHub](https://github.com/UoaWDCC/nzpmc-exam-portal)
