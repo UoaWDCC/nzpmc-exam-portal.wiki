@@ -31,4 +31,4 @@
 - [Git collaboration](https://www.atlassian.com/git/tutorials/syncing) (guide)
 - [GraphQL](https://www.youtube.com/watch?v=ZQL7tL2S0oQ) (video)
 - [VueJS](https://www.youtube.com/watch?v=qZXt1Aom3Cs) (video)
-- The answers to all coding questions xd: [Stack Overflow](https://stackoverflow.com/)
+- The answers to all coding questions xd: [Stack Overflow](https://stackoverflow.com/
