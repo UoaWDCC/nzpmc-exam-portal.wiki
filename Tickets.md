@@ -53,24 +53,6 @@ This is a list of the tests that must be written & passed and documentation that
 
 You may write more if you feel it would help!
 
-## The Definition of Done
-
-This is a checkbox of sub-tasks that must be done for each ticket for it to be marked as complete.  
-General - duplicated across all tickets of a particular category.
-
-### Dev
-- Acceptance criteria met.
-- Required tests written.
-- Required documentation added to GitHub wiki.
-- PR raised and reviewed by 2 team members.
-- PR merged into master/feature branch.
-
-### Admin
-- TODO
-
-### Design
-- TODO
-
 ## Notes
 
 Includes:
