@@ -1,5 +1,3 @@
-For external learning resources, see [[Resources]].
-
 # Git
 
 How do I create, edit, and merge a development branch?
@@ -28,3 +26,10 @@ If you need to collaborate on a branch, push your version of the branch as norma
 
 When ready to merge, raise a PR on [GitHub](https://github.com/UoaWDCC/nzpmc-exam-portal/branches) and merge to master.  
 Do your best to avoid merge conflicts, but if they do arise, message [stuck](https://discord.com/channels/1085807272694919189/1096032910861140028) on Discord for help.
+
+# Links to external learning resources
+- [Agile](https://www.atlassian.com/agile#:~:text=Agile%20is%20an%20iterative%20approach,small%2C%20but%20consumable%2C%20increments.) (guide)
+- [Git collaboration](https://www.atlassian.com/git/tutorials/syncing) (guide)
+- [GraphQL](https://www.youtube.com/watch?v=ZQL7tL2S0oQ) (video)
+- [VueJS](https://www.youtube.com/watch?v=qZXt1Aom3Cs) (video)
+- The answers to all coding questions xd: [Stack Overflow](https://stackoverflow.com/)
