@@ -37,6 +37,3 @@ git remote set-head origin -a
 
 ### [[Sprints]]
 * Overview of the development methodology this project uses.
-
-### [[Tickets]]
-* Explanation of how to interpret/write a ticket.
