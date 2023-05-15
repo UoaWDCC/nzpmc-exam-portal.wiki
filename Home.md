@@ -24,7 +24,7 @@ git remote set-head origin -a
 * Includes conventions for naming commits, branches, pull requests, tickets, etc.
 
 ### [[Learning]]
-* Internal resources for beginners wanting to learn about the tools they may need to develop.
+* Resources for beginners wanting to learn about the tools they may need to develop.
 
 ### [[Links]]
 * Links to tools used in this project and external resources for learning about them.
