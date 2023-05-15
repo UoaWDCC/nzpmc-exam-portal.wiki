@@ -5,6 +5,13 @@ Wiki started: 2023
 
 Contact: projects@wdcc.co.nz
 
+Temp
+```
+git branch -m master main
+git fetch origin
+git branch -u origin/main main
+git remote set-head origin -a
+```
 ***
 
 ### [[Getting Started]]
