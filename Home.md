@@ -21,19 +21,19 @@ git remote set-head origin -a
 * Lays out the repository structure and runs through interaction between the different workspaces and files, explaining some important things to know before contributing to development.
 
 ### [[Conventions]]
-* Includes conventions for naming commits, branches, pull requests, etc.
-
-### [[Design]]
-* Resources for contributing to the visual design of the NZPMC Exam Portal.
+* Includes conventions for naming commits, branches, pull requests, tickets, etc.
 
 ### [[Learning]]
 * Internal resources for beginners wanting to learn about the tools they may need to develop.
 
-### [[Milestones]]
-* Tracks the long-term progression of the project.
-
 ### [[Resources]]
 * Links to tools used in this project and external resources for learning about them.
+
+### [[Design]]
+* Resources for contributing to the visual design of the NZPMC Exam Portal.
+
+### [[Milestones]]
+* Tracks the long-term progression of the project.
 
 ### [[Sprints]]
 * Overview of the development methodology this project uses.
