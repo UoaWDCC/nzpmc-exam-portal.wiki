@@ -77,13 +77,9 @@ query Query {
 - If you've been marked/tagged as a reviewer, review this PR. Make sure to look at all files within this review to ensure everything that pertains to the change is expected. Ensure you mark it as approved, or request changes if need be.
 - Once your PR is approved, merge it into master. Branch protection exists so that two approvals are required before a merge can be made.
 
-# System Architecture
-Review the System [[Architecture]] as given in this wiki.
-
-# Resources
-Review the recommended [[Resources]] as given in this wiki if assistance is needed in learning the tech stack.
-
-# Milestones
-Review the [[Milestones]] as given in this wiki to get an understanding of the progress in this project.
+# Next steps
+1. Review the System [[Repository Structure]] as given in this wiki.
+1. Check out all the links to resources and tools you'll be using on the [[Links]] page.
+1. Review the [[Milestones]] as given in this wiki to understand the long-term progress in this project.
 
 
