@@ -31,18 +31,18 @@ The frontend is built with Vue, and has the following folder structure. *TODO: e
 
 ```
 ├───client
-│   ├───public
-│   └───src
-│       ├───assets
-│       ├───components
-│       │   ├───app
+│   ├───public (Assets directly added to the production build, such as site icons)
+│   └───src 
+│       ├───assets (Used for images/videos/fonts/svgs that are to be imported into vue)
+│       ├───components 
+│       │   ├───app 
 │       │   │   ├───admin
 │       │   │   ├───exam
 │       │   │   │   └───Question
 │       │   │   └───exams
 │       │   ├───auth
 │       │   └───site
-│       ├───gql
+│       ├───gql (All GraphQL-related files)
 │       │   ├───fragments
 │       │   ├───mutations
 │       │   └───queries
