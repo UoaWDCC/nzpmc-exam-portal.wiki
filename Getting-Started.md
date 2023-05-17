@@ -78,8 +78,8 @@ query Query {
 - Once your PR is approved, merge it into master. Branch protection exists so that two approvals are required before a merge can be made.
 
 # Next steps
-1. Review the System [[Repository Structure]] as given in this wiki.
+1. Review the [[Repository Structure]] as given in this wiki.
 1. Check out all the links to resources and tools you'll be using on the [[Links]] page.
-1. Review the [[Milestones]] as given in this wiki to understand the long-term progress in this project.
+1. Review the [[Milestones]] as given in this wiki to understand the long-term progress of this project.
 
 
