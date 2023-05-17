@@ -25,10 +25,3 @@
 # Tools
 - [ScreenToGif](https://www.screentogif.com/)
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)
-
-# Learning
-- [Agile](https://www.atlassian.com/agile#:~:text=Agile%20is%20an%20iterative%20approach,small%2C%20but%20consumable%2C%20increments.) (guide)
-- [Git collaboration](https://www.atlassian.com/git/tutorials/syncing) (guide)
-- [GraphQL](https://www.youtube.com/watch?v=ZQL7tL2S0oQ) (video)
-- [VueJS](https://www.youtube.com/watch?v=qZXt1Aom3Cs) (video)
-- The answers to all coding questions xd: [Stack Overflow](https://stackoverflow.com/)
