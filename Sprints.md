@@ -55,7 +55,7 @@ I encourage you to keep these four categories in the back of your mind as you go
 
 We'll kick off planning by quickly reviewing the project backlog. Then we'll decide on a sprint goal and select relevant tickets to bring into the sprint.
 
-If you're unfamiliar with the WDCC ticket structure, see the [[Conventions]] page or the section on [Ticket structure (optional)](#ticket_structure).
+If you're unfamiliar with the WDCC ticket structure, see the [[Conventions]] page or the section on [Ticket structure (in-depth)](#ticket_structure).
 
 ### Storypointing
 
@@ -127,11 +127,9 @@ These are flexible and fully up to the discretion of each sprint team. Make sure
 
 ***
 
-***
 
 
-
-<h1 id="ticket_structure">Ticket structure (optional)</h1>
+<h1 id="ticket_structure">Ticket structure (in-depth)</h1>
 
 ### Lifecycle (Status)
 - **Backlog:** Ticket is unassigned and in backlog
