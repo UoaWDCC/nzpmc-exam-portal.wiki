@@ -1,6 +1,6 @@
 WDCC follows Scrum methodology (part of Agile). This just means we break down development into small time chunks called sprints to allow continuous deployment and feedback (as opposed to launching everything at once, at the end). We'll work with two-week-long sprints in teams of at least two. Each sprint will consist of backlog refinement, ticket allocation, development, and a retrospective.
 
-There is an in-depth article on Agile in [[Resources]] if you want to learn more.
+There is an in-depth article on Agile in [[Links]] if you want to learn more.
 
 
 # Overview
