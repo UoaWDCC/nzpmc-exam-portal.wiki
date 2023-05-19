@@ -28,7 +28,7 @@ query Query {
 <img width="1088" alt="image" src="https://user-images.githubusercontent.com/60201391/231908321-ebc5f4e4-aa7c-482d-af7b-67160c3196b8.png">
 
 ## Task 2: Run frontend
-- With the backend running, run the frontend (you will need to open a new terminal). Ensure that a user document is already created (see Task 1).
+- With the backend running, run the frontend (you will need to open a new terminal). This is done via the `yarn run client` command in the root directory. In addition, ensure that a user document is already created (see Task 1).
 - Return to the frontend and log in with the email and password you used to create the account.
 - Ensure you can navigate to the following site, and that the info box is blue not red. A red box most likely means the backend is not running properly on your device.
 <img width="1126" alt="image" src="https://user-images.githubusercontent.com/60201391/231909174-92645813-7f2c-487d-9691-03f368e6a7c5.png">
