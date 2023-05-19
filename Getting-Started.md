@@ -11,10 +11,10 @@ Review the Coding [[Conventions]] as given in this wiki. Additionally, ensure yo
 
 # Induction
 ## Task 1: Perform authenticated query on backend
-- Navigate to the Firebase project and add a user login under authentication. Copy your userId.
-- Execute `npm run login -- [userId]`. This should provide you with a JWT (JSON Web Token) authorization header.
-- Alternatively, set the `.env` variable `USER_ID` with your userId. Then, run `npm run login`. This removes the need to constantly fetch your user ID.
-- Run the server and navigate to `/graphql`.
+- Navigate to the Firebase project and add a user login under authentication. Copy your userId. Remember your email and user ID.
+- Add a user document to Firebase by running `yarn run add-user -- [userId]` in the root directory. Alternatively, set the `.env` variable `USER_ID` in the backend folder with your userId. Then, you may just run `yarn run add-user` in the root directory. This removes the need to constantly fetch your user ID.
+- Now run `yarn run service-dev -- [userId]` in the root directory. This should log you in programmatically and spin up the server. This should provide you with a JWT (JSON Web Token) authorization header. Again, the alternative command is `yarn run service-dev`.
+- Navigate to `/graphql` on the server.
 - Add the JWT as a new Authorization header in the headers tab.
 - Attempt to query the server (see below).
 
@@ -27,49 +27,13 @@ query Query {
 
 <img width="1088" alt="image" src="https://user-images.githubusercontent.com/60201391/231908321-ebc5f4e4-aa7c-482d-af7b-67160c3196b8.png">
 
-- You should get an admin role error when trying to run
-```
-query Query {
-  users {
-    users {
-      displayName
-    }
-  }
-}
-
-```
-
-<img width="1128" alt="image" src="https://user-images.githubusercontent.com/60201391/231909602-d7748a78-6f0f-41af-9ea1-352263163888.png">
-
-
-## Task 2: Perform authenticated query with admin claim on backend
-- Execute `npm run admin -- [userId]` or `npm run admin`. Make sure this is done after you log in.
-- Run `npm run login` again to generate a new (admin) JWT and add as header. Ensure the new header is ticked.
-- You should now be able to perform the following query.
-- Note that `npm run user` can be used to remove admin privileges.
-
-E.g.
-```
-query Query {
-  users {
-    users {
-      displayName
-    }
-  }
-}
-
-```
-
-<img width="1128" alt="image" src="https://user-images.githubusercontent.com/60201391/231906633-a402a32f-3ea5-4bda-9919-f0726f565642.png">
-
-## Task 3: Run frontend
-- With the backend running, run the frontend (you will need to open a new terminal).
-- If you have not yet created an account, you will need to do so in Firebase. In Firebase, navigate to <kbd>Authentication</kbd> > <kbd>Users</kbd> and click <kbd>Add user</kbd>. Enter your email and a password in the pop-up that follows. If your email is already in the database, you may need to first delete the existing account (via <kbd>...</kbd> dropdown) before creating a new one.
+## Task 2: Run frontend
+- With the backend running, run the frontend (you will need to open a new terminal). Ensure that a user document is already created (see Task 1).
 - Return to the frontend and log in with the email and password you used to create the account.
 - Ensure you can navigate to the following site, and that the info box is blue not red. A red box most likely means the backend is not running properly on your device.
 <img width="1126" alt="image" src="https://user-images.githubusercontent.com/60201391/231909174-92645813-7f2c-487d-9691-03f368e6a7c5.png">
 
-## Task 4: Ticket 000 Update documentation with name
+## Task 3: Ticket 000 Update documentation with name
 - Create a new branch from `main` of the form `000_add-name-[name]`. E.g., `000_add-name-john-chen`. You can do this by typing `git checkout -b [branchName]`
 - Update your name on the outer `README.md` and commit this change using the prescribed conventions. E.g., `git add .`, `git commit -m 'doc: add name to readme'`. Then, push these changes with `git push -u origin 000_add-name-[name]`.
 - Raise a pull request when you're satisfied with your change. Fill in the template as appropriate. Add yourself as the assignee and add the Tech Lead as a reviewer. Add another member of the team as a reviewer (try to pick someone different to other PR's raised).
