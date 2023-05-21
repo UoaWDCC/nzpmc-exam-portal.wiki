@@ -59,10 +59,16 @@ If you're unfamiliar with the WDCC ticket structure, see the [[Conventions]] pag
 
 ### Storypointing
 
-Storypointing refers to assigning tickets a 'storypoint' score based on the complexity of the user story.
-- More complicated --> higher storypoint
-- More work --> higher storypoint
-- More uncertainty in time to complete --> higher storypoint
+Storypointing refers to assigning tickets a 'storypoint' score based on the complexity of the user story. They're designed to be relative - it is more useful to measure 'x% of what I can do in a sprint' than 'x hours' since we're all at different levels of understanding.
+
+As a loose guide:
+- Aim to have 10 - 20 storypoints per sprint depending on your experience.
+- Allocate storypoints with this question: what proportion of the sprint would it take you to do this task, alone?  
+(As in mostly by yourself, but still able to ask questions to others.)
+
+1. E.g. you're someone who usually takes on 15 storypoints per sprint.
+1. You estimate a task would take you 1/3 of a sprint to do by yourself.
+1. => Assign the ticket 5 storypoints.
 
 For each ticket, we'll first reread the user story and DoD in more detail and define any points of unclarity as a team. We'll then play a round of AgilePoker to generate an average storypoint for the ticket, and follow up on any outlying storypoints.
 
