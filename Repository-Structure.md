@@ -134,6 +134,8 @@ The Quizzes and users are related as follows:
 
 - Each User Quiz points **one** user and **one** quiz
 
+User quizzes are currently created using `addUserQuiz` 
+
 # Deployment
 TBD
 
