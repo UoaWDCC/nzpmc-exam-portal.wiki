@@ -130,9 +130,9 @@ The backend is built with Express.js and Node, exposes a GraphQL API, is hooked 
 
 The Quizzes and users are related as follows:
 
-UserQuiz **has** a userID and quizID
+- UserQuiz **has** a userID and quizID
 
-Each User Quiz points **one** user and **one** quiz
+- Each User Quiz points **one** user and **one** quiz
 
 # Deployment
 TBD
