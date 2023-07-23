@@ -36,8 +36,8 @@ The following are of interest if you wish to write mutations:
    - It is necessary to add *new* mutations defined in the controllers to this file in order for the mutation to be accessible
 - `service/src/controllers`
    - Contains the 'logic' relating to each mutation/query, note that it has already been grouped into files such as `user.ts, userQuiz.ts` so follow the convention or create any new ones if necessary. 
-- `/common/`
-   - Contains models and types that should be defined to allow for code reuse 
+- `/service/src/schemas/*.graphql`
+   - Contains the files that will be used by codegen on backend start to generate relevant types. `/service/src/schemas/mutations.graphql` specifically needs to be edited if a new mutation is to be added
 ## Example
 Using the `addUser` mutation as an example
 
@@ -108,7 +108,7 @@ const addUserMutation: Resolver<
 }
 ```
 
-**Note**: We need to specify a `RequireFields<MutationAddUserArgs, 'input'>`, which can be found within the `/common/` folder in the base directory 
+**Note**: We need to specify a `RequireFields<MutationAddUserArgs, 'input'>`, which can be found within the `/common/` folder in the base directory, and such is generated when codegen is run on startup TODO explain interaction between schema files and codegen
 
 
 # Links to external learning resources
