@@ -123,9 +123,16 @@ The backend is built with Express.js and Node, exposes a GraphQL API, is hooked 
         └───scripts
 ```
 
-
 ### Diagram
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/60201391/232362719-bed4ff40-f3e9-4382-abc1-adb7e89fa4c0.png">
+
+## Quizzes
+
+The Quizzes and users are related as follows:
+
+UserQuiz **has** a userID and quizID
+
+Each User Quiz points **one** user and **one** quiz
 
 # Deployment
 TBD
