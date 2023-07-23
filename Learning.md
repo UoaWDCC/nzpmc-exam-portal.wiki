@@ -36,10 +36,80 @@ The following are of interest if you wish to write mutations:
    - It is necessary to add *new* mutations defined in the controllers to this file in order for the mutation to be accessible
 - `service/src/controllers`
    - Contains the 'logic' relating to each mutation/query, note that it has already been grouped into files such as `user.ts, userQuiz.ts` so follow the convention or create any new ones if necessary. 
-
+- `/common/`
+   - Contains models and types that should be defined to allow for code reuse 
 ## Example
 Using the `addUser` mutation as an example
-TODO
+
+in `service/src/controllers/user.ts`
+
+```
+const addUser = async (
+    id: string,
+    displayName = '',
+    email: string,
+    photoURL: string,
+    firstName: string,
+    lastName: string,
+    yearLevel: string,
+    role: string,
+) => {
+    const user = new User()
+
+    user.id = id
+    user.displayName = displayName
+    user.email = email.toLowerCase()
+    user.photoURL = photoURL
+    user.firstName = firstName
+    user.lastName = lastName
+    user.yearLevel = yearLevel
+    user.role = role
+
+    const newUser = await UserRepository.create(user)
+
+    return await getUser(newUser.id)
+}
+```
+
+and in `service/src/resolvers/mutationResolvers.ts` we have:
+
+```
+const addUserMutation: Resolver<
+    Maybe<ResolverTypeWrapper<User>>,
+    unknown,
+    UserContext,
+    RequireFields<MutationAddUserArgs, 'input'>
+> = async (_parent, { input }, _context) => {
+    const {
+        displayName,
+        email,
+        photoURL,
+        firstName,
+        lastName,
+        yearLevel,
+        role,
+        quizID,
+    } = input
+
+    ...OMMITTED
+
+    const user = await addUser(
+        userID,
+        firebaseDisplayName,
+        email,
+        firebasePhotoURL || '',
+        firstName,
+        lastName,
+        yearLevel || '',
+        role || '',
+    )
+    ...OMMITTED
+    return user
+}
+```
+
+**Note**: We need to specify a `RequireFields<MutationAddUserArgs, 'input'>`, which can be found within the `/common/` folder in the base directory 
+
 
 # Links to external learning resources
 - [Agile](https://www.atlassian.com/agile#:~:text=Agile%20is%20an%20iterative%20approach,small%2C%20but%20consumable%2C%20increments.) (guide)
