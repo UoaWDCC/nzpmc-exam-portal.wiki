@@ -25,3 +25,4 @@
 # Tools
 - [ScreenToGif](https://www.screentogif.com/)
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)
+- [ChatGPT](https://chat.openai.com/) (login using nzpmc@projects.wdcc.co.nz account)
