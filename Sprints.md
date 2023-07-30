@@ -6,26 +6,15 @@ There is an in-depth article on Agile in [[Links]] if you want to learn more.
 # Overview
 
 Sprint cycle length: 2 weeks  
-Sprint team size: 2
-
-### First Week
-- `Mon`: Planning Meeting (10am - 12pm, 260-205)
-- `Thu`: Discord Standup
-
-### Second Week
-- `Mon`: Mid-Sprint Meeting (10am - 12pm, 260-205)
-- `Thu`: Discord Standup
-- `Sun`: Backlog Refinement (leads)
-
-Development sessions are flexible and managed by each sprint team.
-
+Sprint team size: ~2  
+Meetings: Thursdays | 3:15 pm - 4:45 pm | 253-103
 
 # Planning Meeting
 
-Time: Mondays, 10:05 am - 11:55 am  
-Location: 260-205
+Time: Thursdays, 3:15 pm - 4:45 pm  
+Location: 253-103
 
-We'll meet on the first Monday of each sprint to review the previous sprint and plan for the next one. This'll help us maintain a clear sense of direction while having the flexibility to incorporate feedback!
+We'll meet on the first Thursday of each sprint to review the previous sprint and plan for the next one. This'll help us maintain a clear sense of direction while having the flexibility to incorporate feedback!
 
 Consists of a sprint review and sprint planning.
 
@@ -79,10 +68,10 @@ The final part of a planning meeting will involve creating teams of 2 - 3 and as
 
 # Mid-Sprint Meeting
 
-Time: Mondays, 10:05 am - 11:55 am  
-Location: 260-205
+Time: Thursdays, 3:15 pm - 4:45 pm  
+Location: 253-103
 
-We'll meet on the second Monday of each sprint to check in on how everyone is going, and adjust sprint goals/ticket details if needed.
+We'll meet on the second Thursday of each sprint to check in on how everyone is going, and adjust sprint goals/ticket details if needed.
 
 Consists of an in-person standup and dev session.
 
@@ -90,7 +79,7 @@ Consists of an in-person standup and dev session.
 
 ~ 30 min
 
-This standup will follow the same format as the Thursday Discord standups, only one by one as we're in person. Members of the same sprint team will speak consecutively. (So sit together if possible!)
+This standup will follow the same format as the Discord standups, only one by one as we're in person. Members of the same sprint team will speak consecutively. (So sit together if possible!)
 
 ## Dev Session
 
@@ -108,7 +97,7 @@ There is a [ticket-requests](https://discord.com/channels/1085807272694919189/10
 The PM and TL will constantly update the Project Board backlog based on these, and will prepare a list of proposed tickets before each sprint planning meeting to streamline the planning process. Only leads are obligated to do backlog refinement, but anyone is welcome to help if they're keen!
 
 
-# Discord Standups
+# ~~Discord Standups~~ (Cancelled)
 
 ~ 10 min
 
