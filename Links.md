@@ -4,7 +4,8 @@
 # Development
 - [GitHub](https://github.com/UoaWDCC/nzpmc-exam-portal)
 - [Firebase](https://console.firebase.google.com/u/0/project/nzpmc-backend/overview)
-- [Google API](https://console.cloud.google.com/apis/credentials?project=nzpmc-backend)
+- [Apollo](https://studio.apollographql.com/sandbox/explorer)
+- [Google Cloud](https://console.cloud.google.com/apis/credentials?project=nzpmc-backend)
 
 # Agile
 - [Project Board](https://github.com/orgs/UoaWDCC/projects/23)
