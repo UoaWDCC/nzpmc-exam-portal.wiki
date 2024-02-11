@@ -1,5 +1,7 @@
 A series of small checks for those new to this repository.
 
+Also, see last client meeting for onboarding: https://docs.google.com/document/d/1CQkgcqoYMhv646GBb0ZmY1X29VszEMV2Mp0iD4LdpZc/edit#heading=h.9kvlbpedblmp
+
 # Set Up
 Follow the `README.md` file instructions in both the `service` and `client` directories. This relies on Firebase credentials being properly issued. Note that there may be a limit to the number of private keys that can be generated. Use a service such as https://privnote.com/ to create a self-destructing note to pass a private key for use with other members.
 
